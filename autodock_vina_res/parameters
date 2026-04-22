@@ -1,0 +1,7 @@
+Date: Sat 11 Apr 2026 21:47:56 
+Ligand: Oc1ccc(cc1)N(C(=O)c2cc(n3CCCCc23)c4cc5OCOc5cc4C(=O)N6Cc7ccccc7C[C@H]6CN8CCOCC8)c9ccccc9
+Method: Vina
+Target: target.pdb
+Sampling exhaustivity: 4
+Box size: 22 26 20
+Box center: 14.0 16.0 21.0
